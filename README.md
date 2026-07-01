@@ -43,5 +43,18 @@ Run them in the following order:
 
 Alternatively, you can run the entire pipeline programmatically using `nbconvert` or execute the cells directly in any IDE that supports `.ipynb` files (e.g., VS Code).
 
+## Visual Outputs
+
+Below are key visualizations generated during the analysis:
+
+### Bitcoin Fear & Greed Index Over Time
+![Sentiment Over Time](outputs/sentiment_over_time.png)
+
+### Average PnL & Win Rate by Sentiment Regime
+![PnL and Win Rate by Regime](outputs/pnl_by_regime.png)
+
+### Trader Segmentation (Smart Money Analysis)
+![Trader Segments](outputs/trader_segments.png)
+
 ## Findings & Conclusions
 Please refer to `05_summary_and_insights.md` for a complete breakdown of the analytical insights and recommended trading strategies derived from this project.
